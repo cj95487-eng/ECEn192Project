@@ -1,8 +1,7 @@
 bool button_1;
 bool button_2;
 bool button_3;
-bool switch_1;
-bool switch_2;
+bool button_4;
 
 
 void setup() {
@@ -22,7 +21,57 @@ Yboard.set_all_leds_color(100, 180, 255); // Set all LEDs to light blue
 delay(5000);
 Yboard.display.clearDisplay();
 Yboard.display.display();
-Yboard.display.println("There will be 5 clues that you must solve and input in sequence. Press the bottom button to start.");
+Yboard.display.println("There will be 1 clue that you must solve and input a sequence of buttons. Press the bottom button to see the clue.");
 Yboard.display.display();
 delay(5000);
+}
+
+
+void loop() {
+  // Add any code you want to run repeatedly here.
+  // Below are some examples of how to use different parts of the Y-Board.
+  // Delete anything you don't need, and add anything you want.
+  // For a full list of functions available on the Y-board, 
+  // see the header file at .pio/libdeps/esp32/Y-Board v4/include/yboard.h from lines 39-330.
+
+int currentStep = 0;
+
+void loop() {
+if Yboard.get_button
+
+    // STEP 1: Wait for Button A
+    if (currentStep == 0) {
+        if (Yboard.get_button(1)) {
+            currentStep = 1;
+        }
+        else if (switchB_activated() || buttonC_pressed()) {
+            currentStep = 0;
+        }
+    }
+
+    // STEP 2: Wait for Switch B
+    else if (Yboard.get_) {
+        if (switchB_activated()) {
+            currentStep = 2;
+        }
+        else if (buttonC_pressed()) {
+            currentStep = 0;
+        }
+    }
+
+    // STEP 3: Wait for Button C
+    else if (currentStep == 2) {
+        if (buttonC_pressed()) {
+            currentStep = 3;
+        }
+        else if (buttonA_pressed()) {
+            currentStep = 0;
+        }
+    }
+
+    // STEP 4: Puzzle completed!
+    if (currentStep == 3) {
+        Yboard.set_all_leds_color(0, 255, 0);
+        // Unlock the next part of the escape room!
+    }
 }
