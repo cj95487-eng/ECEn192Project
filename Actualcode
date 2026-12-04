@@ -1,1 +1,28 @@
-asdfghj
+bool button_1;
+bool button_2;
+bool button_3;
+bool switch_1;
+bool switch_2;
+
+
+void setup() {
+  Serial.begin(9600);
+  Yboard.setup();
+    
+  // Currently, PIN_1 (#8) is set up to detect voltage and PIN_2 (#15) is set up to provide it
+  // Modify this if you'd like
+  pinMode(PIN_1, INPUT);
+  pinMode(PIN_2, OUTPUT);
+
+Yboard.display.clear();
+Yboard.display.println("Welcome to Y-Board Escape! Solve all of the clues to get to the end! You must hit all of the buttons and switches in sequence or you will have to start over."); // Print text to the display
+Yboard.display.display();
+Yboard.set_led_brightness(200);       // Set the brightness of all LEDs to 200/255
+Yboard.set_all_leds_color(100, 180, 255); // Set all LEDs to light blue
+delay(5000);
+Yboard.display.clearDisplay();
+Yboard.display.display();
+Yboard.display.println("There will be 5 clues that you must solve and input in sequence. Press the bottom button to start.");
+Yboard.display.display();
+delay(5000);
+}
