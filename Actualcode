@@ -9,11 +9,10 @@ bool clueDisplayed = false;
 
 // Konami Code sequence
 // 1 = Up
-// 2 = Down
-// 3 = B
+// 2 = Left
 // 4 = Right
-// 5 = Left
-// 6 = A (change this if your board has a different button mapping)
+// 5 = Down
+
 
 int correctSequence[] = {1, 1, 5, 5, 2, 4, 2, 4};
 
@@ -28,7 +27,7 @@ void setup() {
     pinMode(PIN_1, INPUT);
     pinMode(PIN_2, OUTPUT);
 
-    Yboard.display.clear();
+    Yboard.display.clearDisplay();
     Yboard.display.println("Welcome to Y-Board Escape!");
     Yboard.display.println("Solve the clues to escape!");
     Yboard.display.display();
@@ -38,7 +37,7 @@ void setup() {
 
     delay(5000);
 
-    Yboard.display.clear();
+    Yboard.display.clearDisplay();
     Yboard.display.println("Flip the switch to reveal your clue!");
     Yboard.display.display();
 }
@@ -50,7 +49,7 @@ void loop() {
     // Reveal clue when switch is activated
     if (Yboard.get_switch(1) && !clueDisplayed) {
 
-        Yboard.display.clear();
+        Yboard.display.clearDisplay();
         Yboard.display.println("Your clue is:");
         Yboard.display.println("The Konami Code!");
         Yboard.display.display();
@@ -75,9 +74,9 @@ void loop() {
 
                     // Wrong button: start over
                     currentStep = 0;
-                    Yboard.set_all_leds_color(255,0,0)
+                    Yboard.set_all_leds_color(255,0,0);
 
-                    Yboard.display.clear();
+                    Yboard.display.clearDisplay();
                     Yboard.display.println("Wrong button!");
                     Yboard.display.println("Start over!");
                     Yboard.display.display();
@@ -95,7 +94,7 @@ void loop() {
 
                     Yboard.set_all_leds_color(0, 0, 255);
 
-                    Yboard.display.clear();
+                    Yboard.display.clearDisplay();
                     Yboard.display.println("You got it!");
                     Yboard.display.println("Congratulations Nerd!");
                     Yboard.display.display();
