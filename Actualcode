@@ -75,7 +75,7 @@ void loop() {
 
                     // Wrong button: start over
                     currentStep = 0;
-                    Yboard.setLED
+                    Yboard.set_all_leds_color(255,0,0)
 
                     Yboard.display.clear();
                     Yboard.display.println("Wrong button!");
