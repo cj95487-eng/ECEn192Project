@@ -43,6 +43,7 @@ Yboard.display.printIn("Your clue is: The Konami Code. Good Luck!");
 delay(5000)
 Yboard.display.clearDisplay()
 Yboard.display.display()
+}
 
 if Yboard.get_button
 
@@ -76,7 +77,47 @@ if Yboard.get_button
         }
     }
 
-    // STEP 4: Puzzle completed!
+    // STEP 4: Wait for Button C
+    else if (currentStep == 2) {
+        if (buttonC_pressed()) {
+            currentStep = 3;
+        }
+        else if (buttonA_pressed()) {
+            currentStep = 0;
+
+      // STEP 5: Wait for Button C
+    else if (currentStep == 2) {
+        if (buttonC_pressed()) {
+            currentStep = 3;
+        }
+        else if (buttonA_pressed()) {
+            currentStep = 0;
+
+      // STEP 6: Wait for Button C
+    else if (currentStep == 2) {
+        if (buttonC_pressed()) {
+            currentStep = 3;
+        }
+        else if (buttonA_pressed()) {
+            currentStep = 0;
+
+      // STEP 7: Wait for Button C
+    else if (currentStep == 2) {
+        if (buttonC_pressed()) {
+            currentStep = 3;
+        }
+        else if (buttonA_pressed()) {
+            currentStep = 0;
+
+      // STEP 8: Wait for Button C
+    else if (currentStep == 2) {
+        if (buttonC_pressed()) {
+            currentStep = 3;
+        }
+        else if (buttonA_pressed()) {
+            currentStep = 0;
+
+    // STEP 9: Puzzle completed!
     if (currentStep == 8) {
         Yboard.set_all_leds_color(0, 255, 0);
         // Unlock the next part of the escape room!
