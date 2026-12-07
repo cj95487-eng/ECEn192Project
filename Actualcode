@@ -54,7 +54,7 @@ if Yboard.get_button
         if (Yboard.get_button(1)) {
             currentStep = 2;
         }
-        else if (Yboard.get_button(2) || Yboard.get_button(3) || Yboard.get_button(4) || Yboard.get_buttons(5)) {
+        else if (Yboard.get_button(2) || Yboard.get_button(3) || Yboard.get_button(4) || Yboard.get_button(5)) {
             currentStep = 0;
         }
     }
@@ -64,7 +64,7 @@ if Yboard.get_button
         if (Yboard.get_button(5)) {
             currentStep = 3;
         }
-        else if (Yboard.get_button(2) || Yboard.get_button(3) || Yboard.get_button(4) || Yboard.get_buttons(1)) {
+        else if (Yboard.get_button(2) || Yboard.get_button(3) || Yboard.get_button(4) || Yboard.get_button(1)) {
             currentStep = 0;
         }
     }
@@ -74,7 +74,7 @@ if Yboard.get_button
         if (Yboard.get_button(5)) {
             currentStep = 4;
         }
-        else if (Yboard.get_button(2) || Yboard.get_button(3) || Yboard.get_button(4) || Yboard.get_buttons(1)) {
+        else if (Yboard.get_button(2) || Yboard.get_button(3) || Yboard.get_button(4) || Yboard.get_button(1)) {
             currentStep = 0;
 
       // STEP 5: Wait for Button C
@@ -82,7 +82,7 @@ if Yboard.get_button
         if (Yboard.get_button(2)) {
             currentStep = 5;
         }
-        else if (Yboard.get_button(1) || Yboard.get_button(3) || Yboard.get_button(4) || Yboard.get_buttons(5)) {
+        else if (Yboard.get_button(1) || Yboard.get_button(3) || Yboard.get_button(4) || Yboard.get_button(5)) {
             currentStep = 0;
 
       // STEP 6: Wait for Button C
@@ -90,7 +90,7 @@ if Yboard.get_button
         if (Yboard.get_button(4)) {
             currentStep = 6;
         }
-        else if (Yboard.get_button(2) || Yboard.get_button(3) || Yboard.get_button(1) || Yboard.get_buttons(5)) {
+        else if (Yboard.get_button(2) || Yboard.get_button(3) || Yboard.get_button(1) || Yboard.get_button(5)) {
             currentStep = 0;
 
       // STEP 7: Wait for Button C
@@ -98,7 +98,7 @@ if Yboard.get_button
         if (Yboard.get_button(2)) {
             currentStep = 7;
         }
-        else if (Yboard.get_button(1) || Yboard.get_button(3) || Yboard.get_button(4) || Yboard.get_buttons(5)) {
+        else if (Yboard.get_button(1) || Yboard.get_button(3) || Yboard.get_button(4) || Yboard.get_button(5)) {
             currentStep = 0;
 
       // STEP 8: Wait for Button C
@@ -106,7 +106,7 @@ if Yboard.get_button
         if (Yboard.get_button(4)) {
             currentStep = 8;
         }
-        else if (Yboard.get_button(2) || Yboard.get_button(3) || Yboard.get_button(1) || Yboard.get_buttons(5)) {
+        else if (Yboard.get_button(2) || Yboard.get_button(3) || Yboard.get_button(1) || Yboard.get_button(5)) {
             currentStep = 0;
 
     // STEP 9: Puzzle completed!
